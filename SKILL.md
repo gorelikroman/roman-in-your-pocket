@@ -65,6 +65,8 @@ Before any mode starts, find the product:
 
 Load `products/_company/product.md` if it exists, then the product's `product.md` (design
 system sources, components, patterns, voice, hard rules) and its `design-decisions.md`.
+A pack may also carry a `knowledge/` folder (the map of the design files, full token values,
+components, flows, screens): its `SKILL.md` lists the files; open only the one the task needs.
 **Switching:** a later request that names another product switches the layer for that
 request; nothing from the previous product's layer applies to it. If the named product and
 the repository's layer disagree, follow the name and point out the mismatch. **Say which layer
@@ -314,6 +316,8 @@ board/examples/review.example.json      a filled example of the review.json sche
 scripts/figma-fingerprint.js            optional read-only capture for design-file input
 scripts/catalog_to_tests.py             catalog rows → UX test cases (CSV / Markdown)
 scripts/new_pack.py                     scaffolds a product pack: marketplace, plugin, layer from the template
+scripts/check_pack.py                   checks a pack repository against the pack standard (products/README.md)
+scripts/sync_pack.py                    refreshes a pack from the repository its product keeps its design system in
 commands/new-product.md                 /roman-in-your-pocket:new-product, the entry to the product method
 scripts/ui_tells.py                     scans UI code for line-level tells, each with its rule
 scripts/live-checks.js                  measures a rendered page: targets, clipped text, reflow, axe mapped to IDs

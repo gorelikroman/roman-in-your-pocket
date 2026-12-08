@@ -55,9 +55,14 @@ Work section by section in `product.md`; mark each value with its source.
    date the summary was taken from, and that the handbook wins. Otherwise delete §0; the layer is
    the handbook.
 2. **§1 The product** and **§3 Voice and terms** — from the requester's answers.
-3. **§2 Design system sources** — the links as given. Token roles: read the token source (or
-   the design tool through its integration, read-only) and map roles to token names; values
-   stay in the source.
+3. **§2 Design system sources** — the links as given, each with how to get there: the library
+   and its pages, the product's design files down to the page and the handoff section, the
+   component docs with their address or the command that runs them. Token roles: read the token
+   source (or the design tool through its integration, read-only) and map roles to token names;
+   values stay in the source. When the product keeps long documents in a repository (a map of
+   the design files, token values, a component list, flows), list them as `copies` in
+   `source.json` and let `scripts/sync_pack.py` bring them into `knowledge/`
+   (`products/README.md` · The pack standard).
 4. **§4 Components** and **§5 Patterns** — from the library and from the learn-mode review below.
 5. **§6 Hard rules** — only what the owner states as non-negotiable. A rule the critic merely
    observed is a `candidate` row in the log, not a hard rule.
@@ -112,6 +117,8 @@ questions). After each round:
 
 ## 6. Publish
 
+- **Check:** `python3 scripts/check_pack.py <pack-repo>` — every pack keeps the standard's files
+  and sections.
 - **Pack:** commit and push the pack repository (private if the product is not public), then
   every teammate who works on the product runs
   `claude plugin marketplace add <owner>/<pack-repo>` and
@@ -120,7 +127,10 @@ questions). After each round:
   `.claude/settings.json`.
 - **Updates:** a commit plus a `version` bump in the pack's `plugin.json`; teammates run
   `claude plugin update`.
-- **A summary layer** (§0 filled) goes stale when its handbook changes: re-read the handbook,
-  update the layer and the log, record the new commit or date in §0, bump the version.
+- **A summary layer** (§0 filled) goes stale when its handbook changes. With `source.json`:
+  `python3 scripts/sync_pack.py <pack> --source <checkout>` refreshes the copies, the log
+  snapshot, the commit and the version, and lists the chapters whose prose `product.md` has to
+  absorb. Without it: re-read the handbook, update the layer and the log, record the new commit
+  or date in §0, bump the version.
 - **Check:** in a fresh session, "review <a screen> in <Name>" must open the pack and start the
   answer with "Product: <Name>".

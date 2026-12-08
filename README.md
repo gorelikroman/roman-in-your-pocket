@@ -149,7 +149,15 @@ Without Claude, the scaffold alone:
 python3 scripts/new_pack.py ../my-product-packs --product "Alpha" --names "Alpha, Alpha app" --owner "Design team"
 ```
 
-The layer's format and how packs load: `products/README.md`.
+The layer's format, the pack standard and how packs load: `products/README.md`. Two tools keep
+packs in order:
+
+```bash
+# every pack answers the same questions in the same places
+python3 scripts/check_pack.py ../my-product-packs
+# a pack that follows a design-system repository: what changed, then refresh
+python3 scripts/sync_pack.py ../my-product-packs/plugins/roman-in-your-pocket-alpha --source ../alpha-ds --check
+```
 
 Switching between products: name the product in the request ("review the settings screen in
 Alpha"), matched against the `Names` line of each `product.md`; in a product repository its
@@ -171,7 +179,7 @@ rules only".
 | `templates/` | Screen card, finding, report, decisions log, design brief, build note, UX spec, test plan, bug report, CLAUDE.md snippet |
 | `products/` | How product layers and packs work, and a blank layer |
 | `board/` | The decision board: build script, page shell, example |
-| `scripts/` | Figma capture, catalog → test cases, UI tells scan, live layout checks on a rendered page, product pack scaffold, integrity check |
+| `scripts/` | Figma capture, catalog → test cases, UI tells scan, live layout checks on a rendered page, product pack scaffold, pack check and sync, integrity check |
 | `evals/` | Routing evals and how to run them |
 | `pilot/README.md` | Pilot guide for the team: install, tasks per role, feedback form |
 | `.claude-plugin/` | Plugin manifest and marketplace |

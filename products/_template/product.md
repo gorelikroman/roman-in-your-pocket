@@ -39,14 +39,18 @@
 
 ## 2. Design system sources
 
-<!-- Where the truth lives. The skill reads these; it never invents values. -->
+<!-- Where the truth lives, and how to get to it. The skill reads these; it never invents values.
+     Every row answers "where is it, and how do I open or run it". A pack that follows a source
+     repository can also carry copies of the long documents in `knowledge/` (products/README.md ·
+     The pack standard); name each copy in the Notes column of its row. -->
 
 | Source | Link / path | Notes |
 |---|---|---|
-| Component library (design) | `<Figma library URL>` | |
-| Design tokens | `<repo path or package, e.g. packages/tokens>` | |
-| Component code | `<repo path or package>` | |
-| Component docs / Storybook | `<URL>` | |
+| Component library (design) | `<Figma library URL or file key; the pages that hold foundations and components>` | |
+| Product design files | `<file → page → section for each flow; which section is the handoff>` | |
+| Design tokens | `<repo path or package, e.g. packages/tokens; the design-tool variable collections>` | |
+| Component code | `<repo path or package; how it is installed and imported>` | |
+| Component docs / Storybook | `<URL, or the command and port to run it; how its groups are organised>` | |
 | Icon set | `<…>` | |
 
 Token roles the skill should know by name (values stay in the source):
@@ -60,6 +64,7 @@ Token roles the skill should know by name (values stay in the source):
 | spacing ladder | | |
 | type ladder | | |
 | radius ladder | | |
+| sizes (control heights, hit area, icons, breakpoints) | | |
 | borders and elevation (shadows) | | |
 | motion durations and easing | | |
 
