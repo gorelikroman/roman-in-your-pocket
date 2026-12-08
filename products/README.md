@@ -47,6 +47,69 @@ A product layer is "the project's confirmed decisions" in the precedence order o
 one. The **hard rules** section of `product.md` is the project's hard rules of the review
 method (§4.5): breaking one is `debt` with no `context` exception.
 
+## The pack standard
+
+Every pack answers the same questions in the same places, so a person or an agent who knows one
+pack can read any other. `scripts/check_pack.py <pack-repo>` checks it.
+
+| Question | Where the answer is |
+|---|---|
+| Which product is this, and which is it not? | `SKILL.md` description (`Names - …`), `product.md` header |
+| Where does the truth live, and which commit is this pack from? | `product.md` §0, `source.json` |
+| Where is what in the design tool: the library, the product's files, pages, the handoff section? | `product.md` §2, rows "Component library" and "Product design files" |
+| Where are the components documented, and how do I open or run that? | `product.md` §2, row "Component docs / Storybook" |
+| Which tokens exist: colour, type, spacing, radius, sizes, elevation, motion? | `product.md` §2 token roles; full values in `knowledge/` when the pack carries them |
+| Which component in which situation? | `product.md` §4 |
+| How are screens put together, and which states does a flow draw? | `product.md` §5 |
+| What is never allowed? | `product.md` §6 |
+| How does it move? | `product.md` §7 |
+| How do I work in the design file and in the code? | `product.md` §9 |
+| What is decided, what is open, what is known to be behind? | `design-decisions.md`, `product.md` §8 and §10 |
+
+`product.md` keeps its eleven sections under the same numbers and titles in every pack
+(`_template/product.md`). §0, §8 and §9 may be absent when the product has nothing to say
+there; no other section is added, renumbered or renamed. What does not fit a section goes into
+a subsection of the nearest one.
+
+A pack holds the same files in every product; only the last three are optional:
+
+```
+plugins/roman-in-your-pocket-<slug>/
+  .claude-plugin/plugin.json                 name: roman-in-your-pocket-<slug>, version
+  skills/product-layer/SKILL.md              the product's names; lists the files below
+  skills/product-layer/product.md            the passport, §0–§10
+  skills/product-layer/design-decisions.md   the decisions log
+  skills/product-layer/source.json           optional: the repository and commit the pack follows
+  skills/product-layer/knowledge/            optional: copies of the product's own long documents
+  skills/<another-skill>/SKILL.md            optional: a procedure only this product has
+```
+
+**`knowledge/`** holds documents that are too long for the passport and that the product
+already keeps: the map of the design files, the full token values, the component list with
+props, the flows, the screens. They are copies; the originals stay in the product's repository,
+and `source.json` lists each copy. `SKILL.md` names every file in `knowledge/` with one line on
+what it is for, and the critic opens only the one a task needs.
+
+**`source.json`** is for a pack that follows a repository (a design system, a handbook):
+
+```json
+{
+  "repository": "<owner>/<repo>",
+  "commit": "<short sha the pack was taken from>",
+  "synced": "<YYYY-MM-DD>",
+  "watch": ["docs/design-handbook"],
+  "log": "docs/design-handbook/decisions.md",
+  "copies": { "docs/design-handbook/tokens.md": "knowledge/tokens.md" }
+}
+```
+
+`watch` lists the paths whose changes `product.md` has to absorb; `log`, when the product keeps
+its decisions log in the repository, makes `design-decisions.md` a snapshot of it; `copies` maps
+source files to files in the pack. `scripts/sync_pack.py <pack> --source <checkout>` refreshes
+the copies, the snapshot, the commit and the version, and lists the watched files that changed;
+with `--check` it only reports and exits 1 when the pack is behind. A pack with no source
+repository has no `source.json`: its `product.md` is the handbook.
+
 ## Creating a layer for a product
 
 The full procedure — the inputs to ask for, the scaffold, filling the passport, learning from
@@ -73,8 +136,9 @@ The quickest way is `/roman-in-your-pocket:new-product` (the whole procedure, `m
 or the scaffold alone, `python3 scripts/new_pack.py <pack-repo> --product "<Name>" --names
 "<names>"`. The structure it writes:
 
-A pack is a plugin with one skill that holds the layer's files. Keep packs in a private
-repository of your own that doubles as a marketplace:
+A pack is a plugin with one skill that holds the layer's files (the optional files: The pack
+standard, above). Keep all your packs in one private repository of your own that doubles as a
+marketplace, so the team adds one marketplace and installs the products it works on:
 
 ```
 <your-product-packs>/
@@ -120,7 +184,8 @@ claude plugin marketplace add <your-org>/<your-product-packs>
 claude plugin install roman-in-your-pocket-alpha@<your-product-packs>
 ```
 
-Updating a layer is a commit to the pack and a version bump in its `plugin.json`; teammates
+Before a push, `python3 scripts/check_pack.py <pack-repo>` checks every pack against the
+standard. Updating a layer is a commit to the pack and a version bump in its `plugin.json`; teammates
 run `claude plugin update roman-in-your-pocket-alpha@<your-product-packs>`. To give a whole product
 repository's team the pack automatically, list the marketplace and the plugin in that
 repository's `.claude/settings.json` (`extraKnownMarketplaces`, `enabledPlugins`), as in the

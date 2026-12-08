@@ -3,6 +3,23 @@
 Versions follow `.claude-plugin/plugin.json`. Plugin installs stay on a version until it is
 bumped here and in the manifest.
 
+## 2.2.0 — 2026-12-08
+
+One order for every product pack:
+
+- **The pack standard** (`products/README.md`): the questions every pack answers and where each
+  answer is; `product.md` keeps sections 0–10 under the same numbers and titles in every pack;
+  the optional `source.json` (the repository and commit a pack follows) and `knowledge/` (copies
+  of the product's own long documents: design-file map, token values, components, flows).
+- **Layer template** §2: a row for the product's design files (file → page → section, the
+  handoff section), how the component docs are opened or run, and a sizes token role.
+- **`scripts/check_pack.py`** checks a pack repository against the standard: marketplace,
+  manifests, the skill's names, the sections of `product.md`, what §2 must name, `source.json`.
+- **`scripts/sync_pack.py`** refreshes a pack from its source repository as `source.json`
+  describes: copies into `knowledge/`, the decisions-log snapshot, the commit, the version; lists
+  the watched files whose changes the prose has to absorb. `--check` for CI.
+- All of a team's packs belong in one pack repository, one marketplace.
+
 ## 2.1.0 — 2026-11-19
 
 What building two real product packs taught the product method:

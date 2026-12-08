@@ -20,3 +20,7 @@ jobs:
         run: |
           python3 scripts/catalog_to_tests.py --sections A,K --platform web --level REQ > /dev/null
           python3 scripts/ui_tells.py board > /dev/null
+      - name: A scaffolded pack follows the pack standard
+        run: |
+          python3 scripts/new_pack.py /tmp/packs --product "Alpha" --names "Alpha, Alpha app" > /dev/null
+          python3 scripts/check_pack.py /tmp/packs

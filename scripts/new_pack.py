@@ -165,8 +165,8 @@ its pack. Add a product: `/roman-in-your-pocket:new-product` in Claude Code, or
               os.path.join(layer, "SKILL.md"), os.path.join(layer, "product.md"),
               os.path.join(layer, "design-decisions.md")]:
         print("  " + rel(p))
-    print(f"\nNext: fill product.md §0–§10 and the decisions log (method/product-method.md), push the "
-          f"repository, then:\n  claude plugin marketplace add <owner>/{os.path.basename(repo)}\n"
+    print(f"\nNext: fill product.md §0–§10 and the decisions log (method/product-method.md), run "
+          f"scripts/check_pack.py {os.path.relpath(repo)}, push the repository, then:\n  claude plugin marketplace add <owner>/{os.path.basename(repo)}\n"
           f"  claude plugin install {plugin}@{market['name']}")
 
 
