@@ -271,11 +271,11 @@ Findings are measured against the screen's declared intent and density (a dense 
 - **Catalog:** I-05
 
 ### No blinding monotony, and the inverted dominant
-- **Rule:** A long uniform module feed blinds the eye: break long feeds with a rhythm shift, a composition pause (air) or a special (≤ 2 modules), placed by a repeatable rule, so dense zones give way to open ones; a short grid (one or two floors) needs no break. In a dense grid the entry point can be an EMPTY cell — a deliberate pause reads as the dominant.
+- **Rule:** A long uniform module feed blinds the eye: break long feeds with a rhythm shift, a composition pause (air) or a special (≤ 2 modules), placed by a repeatable rule, so dense zones give way to open ones; a short grid (one or two floors) needs no break. In a dense grid the entry point can be an EMPTY cell — a deliberate pause reads as the dominant. The same holds for a detail or dashboard screen built as a column of equal cards: the screen's main content leaves the card stack (a header zone of its own), what matters less goes quiet (a plain row, a link), and one card becomes an island, a surface with colour or a photograph, so the column is not one grey ladder.
 - **Why:** After several identical floors the brain stops registering content, and emptiness is the contrast in a packed field [habituation].
 - **Check:** Count identical floors in a row; more than ~3–4 with no shift is a violation. Does the screen breathe unevenly, or is it a monotone grid of identical boxes — the same card, gap and density everywhere? Is the pause placed by rule (every N items) rather than by taste?
 - **Severity:** warning (note for short grids)
-- **Tells:** Twelve identical rows; the same image-left / text-right block repeated for every section; cards undifferentiated by role.
+- **Tells:** Twelve identical rows; the same image-left / text-right block repeated for every section; cards undifferentiated by role; nine equal white cards down a detail screen, each with the same small grey heading; every block of a selling screen at the same weight, the offer no louder than the fine print.
 
 ### One grid describes every floor
 - **Rule:** A single column grid governs every floor of the page; floors may use different module counts, but all module edges sit on the same grid, and module headings keep the SAME size across floors — differences are content only (rhyme, not restyling).

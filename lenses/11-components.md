@@ -298,6 +298,34 @@ Keyboard, focus and target floors are lens 10; checkboxes, radios and switches a
 - **Tells:** a 4 px gap as the only drop target between rows; a list that scrolls to the bottom the instant the ghost touches the edge; text selecting during a drag.
 - **Catalog:** J-09, J-10
 
+### A tappable row has a destination
+- **Rule:** A row, card or tile that looks tappable (a chevron, a press state, a whole-surface target) opens a screen or a sheet that exists. When there is nothing to open, the content is shown in place and the affordance is removed. A list of rows is navigation: content the user came to read is not folded into it.
+- **Why:** A control that leads nowhere teaches the user to stop trying the others [affordance and signifier] [feedback loop].
+- **Check:** For every chevron and every whole-surface target on the screen, name the destination frame. For every list of rows, ask what the user came to this screen to see and whether it is visible without a tap.
+- **Severity:** warning
+- **Tells:** a "Monthly plan" row with a chevron and no screen behind it; deliveries, the thing the user checks, reduced to one row among settings; a row added for a flow the product does not have.
+
+### A carousel only when the set cannot be shown
+- **Rule:** A small set (about three items) is shown whole, with the lead item larger than the rest; a carousel is for a set too large to show at once. Each carousel has a heading that says what the set is, and its cards share one height.
+- **Why:** What is off-screen is not weighed, and a sideways gesture is found by a minority (lens 01 · Hint at hidden content) [recognition over recall].
+- **Check:** Count the items and count how many are visible without a gesture. Is the lead item distinguishable by size? Read the carousel's heading.
+- **Severity:** warning
+- **Tells:** three products in a carousel with two off-screen; three equal tiles too small to read the product; two carousels in a row with no headings; cards of four heights in one track.
+
+### Equal heights come from content, not from stretching
+- **Rule:** Cards in one row or track share a height because they share a structure. A card with less content is not stretched to its neighbour's height with a void in the middle: it gets the block its siblings have, or it keeps its own height where the layout allows.
+- **Why:** An unexplained gap inside a card reads as missing content [gestalt grouping].
+- **Check:** Find the tallest and the shortest card of each row and look at what fills the difference.
+- **Severity:** note
+- **Tells:** a review without a photograph stretched to the height of the photo card, its product line stranded at the bottom after a gap.
+
+### A picture in a tile keeps a margin
+- **Rule:** A cut-out picture placed in a tile (a product in a thumbnail, a logo in a chip) keeps a clear margin on every side; it never touches the tile's edge.
+- **Why:** A figure touching its frame fuses with it, and the tile stops reading as a container [figure–ground].
+- **Check:** Look at the smallest thumbnails first: any picture touching an edge?
+- **Severity:** note
+- **Tells:** a 44 px tile filled edge to edge by the product; pictures at different insets in sibling tiles.
+
 ## Tables, charts and bulk selection
 
 ### Table for comparing data, with real structure

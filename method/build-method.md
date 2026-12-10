@@ -65,6 +65,14 @@ Rules of the brief:
   section, and any references the requester gave. A spec (`templates/ux-spec.md`), when there
   is one, already answers §1 and §2. The project's confirmed rows are defaults; its `decision-needed` rows are
   followed the way the neighbouring screens follow them, and flagged (never a third variant).
+- **Name what was opened.** The brief lists the shipped screens and components that were
+  actually opened for this job ("read: order detail, plan page, the library's section
+  header"). A screen whose headings, icons, card style or colour mode match no neighbour was
+  built without reading them; it is the correction owners make most often.
+- **The owner's last hand edit is the base.** When the owner has edited a frame, a variant or
+  a twin by hand, the next version starts from a copy of that edit, never from the builder's
+  earlier one. Their edits are decisions: every one is carried forward, and nothing they
+  removed comes back.
 - **Ask only what the inputs cannot answer.** Usually the verb, the audience's state and the
   target platform. A ticket, a PRD or a user story usually answers fields 1 and 2; say where
   each answer came from.
@@ -73,9 +81,44 @@ Rules of the brief:
 - **References are patterns, not identities.** Port the pattern the references share, keep
   the project's own components and colours (review method §8, the last row of the feedback
   table).
+- **A frame the requester points to is a specification.** A link to a frame of the same
+  product, or a screenshot of it, given with "like this", is reproduced whole: structure,
+  order, sizes, every section, not the one detail that stood out. Before the result is shown
+  it is compared with that frame section by section. A motion that already exists in the
+  design file is ported from its source component, timeline and values, never re-invented
+  from the look of one frame.
+- **Prior art before a new kind of screen.** When the product has no screen of this kind yet
+  (a tracker, a calculator, a dashboard widget), look at how three to five established
+  products solved it before drawing, and name them in the brief. A screen type invented from
+  nothing shows it.
+- **"This" without a pointer is asked about.** When the request says "this element" or "this
+  block" with no link, frame or screenshot, ask which one; a wrong guess costs a round and
+  leaves stray variants behind.
+- **Work where the requester works.** If they named the design file, the prototype or the
+  code, the work happens there, not in a medium that is easier for the builder.
 - **No log yet.** Build against the universal rules only. Every project-specific choice made
   along the way (a component, a colour role, a spacing ladder) is a `rule-candidate` in the
   build note, never a rule.
+
+### Porting from another surface
+
+Web to app, mobile to desktop, the shipped product to its redesign:
+
+- **Capture the real source first, completely.** Every block in its order, the real copy, the
+  real images, the real options. A summary of a page is not the page. If the source cannot be
+  read (blocked, behind a login, cut short), stop and say so; never fill the gap from memory
+  or from a search result.
+- **Diff before drawing.** List where the ticket or the plan differs from what ships today, as
+  a table the owner answers line by line: what ships, what the ticket says, the question, an
+  empty answer column. Where the ticket contradicts the shipped product, ask; do not pick.
+- **Port everything, then cut on purpose.** A block left out is a decision with its reason in
+  the build note, never an omission.
+- **Desktop from mobile** is rebuilt from the current mobile screen, not stretched from it and
+  not patched from an older desktop file (lens 12 · The desktop twin is rebuilt at desktop
+  scale).
+
+When the page is for an audience nobody has studied yet, the research comes before the brief:
+`method/research-method.md`.
 
 ---
 
@@ -139,6 +182,15 @@ build, also walk the REQUIRED rows of the catalog sections the screen touches
 - An open choice between directions is the owner's call, presented like a `decision-needed`
   item: the options, what each optimises, the builder's hypothesis. The decision board
   (`board/`) can carry it when the options are rendered.
+- **One idea and one dominant per direction.** The next round is not assembled from the parts
+  the owner liked in the previous one. Carry over the property they named ("compact", "the
+  next step is easy to see"), not the fragment: a collage of liked parts has no dominant and
+  reads as generated (lens 13 · Cleanup pass).
+- **A new direction is a new variant beside the current one.** A frame the owner has edited
+  or approved is never rebuilt in place to try an idea.
+- **A dislike without a reason gets options, not a guess.** "I don't like this part", no axis
+  named: show three to five variants that differ on different axes and let the choice name
+  the axis.
 
 ---
 
@@ -175,6 +227,12 @@ pattern or component → correct a value → add something new (precedence rule 
 `SKILL.md`). **Hierarchy tools in order**: contrast → space → size → weight → colour; lines
 and boxes last.
 
+**A family of pages shares mechanics, not content.** Category pages, product lines, plan
+types: the header, the product card, the FAQ component and the footer are shared and may be
+produced in one pass. The sections that argue (what the visitor wants back, what they fear,
+the proof) are composed per page from that page's audience (lens 04 · A page family shares
+mechanics, not content). A batch operation never writes an argument.
+
 ---
 
 ## 6. Per medium
@@ -192,6 +250,28 @@ and boxes last.
 - When a design-tool integration is used (for example the Figma MCP server), follow that
   tool's own instructions for writing to the file; this method decides what to build, not
   how the tool writes it.
+- Text is set by a text style, never by a typed size and line height: a typed value drops the
+  tracking and whatever else the style carries.
+- A change to a repeated element goes to every copy in the file in the same pass, older
+  sections and review pages included. Then look at what the change moved: the neighbours, the
+  bottom of the screen, the sticky zone.
+- Real images: the product's renders and photographs, from the library or the asset folder.
+  Look before writing "no image exists"; a grey tile is a placeholder (§9).
+- Every string is in the language of the active mode; prices, dates and numbers come from
+  variables in that mode's format (lens 07 · One number format per product).
+- Unique screens first, states second: settle the screens that have no sibling before
+  multiplying states, and keep a list of the screens still to draw.
+- Keep the board readable. Once a variant is chosen the rejected ones are deleted. The frames
+  of one flow share a height; only those whose content needs it are taller. A mockup sits next
+  to the checklists or research it answers.
+
+### A prototype for showing
+
+- Built as real layout from the design file's layer tree, never as image slices of the
+  mockup: slices cannot move by meaning and fall behind the file at its next edit.
+- Compared with the mockup before it is shown: the header, every section, the order.
+- One self-contained file, images embedded, when it will be opened on another machine or
+  shared by a link.
 
 ### Code (a component, a screen, a branch)
 
@@ -232,11 +312,20 @@ omissions; they are not a verdict.
 - **The state matrix** from §2: every required state exists in the artifact.
 - **The stress set**: which of the five cases were rendered; the rest are listed.
 - **Twins**: the same string styled the same on the mobile and desktop (or variant) twins.
+- **The reference**, when one was given: compared section by section, the differences listed.
+- **Copies**: every copy of a changed element was updated, and nothing next to it moved or
+  was clipped.
+- **Reuse**: nothing was hand-built where the library or a neighbouring screen already has it
+  (a card, a testimonial, an icon, a render).
+- **Jobs and destinations**: a block whose task cannot be said in one line is removed; a row
+  with a chevron leads to a drawn screen or loses the chevron (lens 11 · A tappable row has a
+  destination).
 
 Then write the **build note** (`templates/build-note.md`), next to the artifact or in the
 pull request description:
 
-- the brief (or a link to it);
+- the brief (or a link to it), with what was opened before building: shipped screens,
+  components, references, the source of a port;
 - the rules applied: the lens pack, the project rows followed, the catalog IDs walked;
 - conflicts and how they were resolved, citing the precedence order;
 - deviations from `warning` rules, each with its reason (a review reads these as `context`);
@@ -261,6 +350,9 @@ The build note ends with the next step: a review in review mode, which input it 
   (§7) after each.
 - **Keep the old version** next to the new one; compare by content, not by position
   (review method §9).
+- **A remark made twice is a rule that failed.** When the owner repeats a correction, stop
+  patching the spot. Say the rule back in one line, then check the whole artifact for it,
+  every screen and every copy, before showing anything again.
 - **After a review**, fix what the owner marked `fix` on the decision board, in the order of
   the fix priority the owner set; a `blocking` finding is fixed regardless. Re-test on the
   same evidence that opened the finding.

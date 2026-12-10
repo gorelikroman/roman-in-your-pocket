@@ -8,6 +8,7 @@
 - **Artifact:** `<design file + frame keys | branch / PR | spec path>`
 - **Brief:** `<path to the design brief, or "inline below">`
 - **Medium / platform:** `<…>`
+- **Opened before building:** `<shipped screens · components · references · the source of a port>`
 
 ## Rules applied
 
@@ -49,6 +50,9 @@ Stress set rendered: `<which of: longest string · unbreakable string · zero it
 - Grayscale: `<hierarchy survives? what was adjusted>`
 - Route: 1 `<…>` → 2 `<…>` → 3 `<…>`
 - Every `blocking` constraint satisfied: `<yes | list what is not, and why the handoff waits>`
+- Reference compared section by section: `<n/a | the frame, and what still differs>`
+- Copies of changed elements updated: `<n/a | where, and what was checked next to them>`
+- Hand-built where the library has it: `<nothing | what, and why>`
 
 ## Open decisions (owner's call)
 

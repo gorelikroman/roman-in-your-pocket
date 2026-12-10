@@ -32,6 +32,13 @@ Error wording and recovery live in lens 05; twin-screen string drift in lens 02.
 - **Tells:** a hint that appears only after the error; a button labelled "Password" instead of "Save password"; a label that explains the format and leaves the object unnamed.
 - **Catalog:** M-04
 
+### One thought, one place
+- **Rule:** One fact is said once on a screen, in the place where it decides something. Several lines that differ in wording and agree in meaning collapse into one line or one row of chips; a subtitle adds to its title and never restates it. The sentence about a subscription says what the user gets next, not only that they can leave.
+- **Why:** The same fact in different words reads as different facts until the reader has compared them, and that comparison is work [processing fluency] [cognitive load].
+- **Check:** For each card, write every line as the fact it states and strike the duplicates. Read each reassurance about a recurring plan: does it sound like a way out of something permanent?
+- **Severity:** note
+- **Tells:** "no fee", "nothing is added" and "cancel any time" each repeated under every option of one card; a step that says "we make you a plan and you can cancel it whenever you like" where "your advisor helps you keep the result" was meant.
+
 ### Verb-first buttons that repeat the consequence
 - **Rule:** A button label starts with the verb naming its action ("Send", "Save draft", "Delete project"); never "OK!", "Let's go!", "Yes"/"No" on anything consequential. A confirmation dialog is answerable without reading its body: "Delete this project?" offers "Delete project" and "Cancel". A multi-step flow uses one vocabulary throughout ("Get started" to enter; "Continue" or "Next", pick one, to advance; "Done" to finish).
 - **Why:** Users act on the button, not the paragraph; a generic label forces them to read everything.

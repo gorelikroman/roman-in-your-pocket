@@ -120,19 +120,24 @@ lessons: `method/review-method.md`.
 1. **Brief first.** The seven-field card written before the screen: the verb, the business
    outcome, planned anatomy, chosen devices, the intended dominant and route, the
    constraints, portability (`templates/design-brief.md`). Read the project's log, library
-   and neighbouring screens first; ask only what they cannot answer.
+   and neighbouring screens first, and name the ones opened; ask only what they cannot
+   answer. Start from the owner's last hand edit. A frame they point to is reproduced whole;
+   a port starts from the real source, captured completely. A page for an audience nobody
+   has studied starts with `method/research-method.md`.
 2. **Scenario model and state matrix** before any layout (lens 05): which states every
    screen and component must have, and the stress set for text-bearing components.
 3. **The lens pack as constraints**, routed as below: `blocking` is a hard constraint,
    `warning` a default that needs a written reason to break, `note` a consideration.
 4. **Directions.** One version when the direction is fixed; two or three when it is open,
-   each differing on one named axis.
+   each differing on one named axis, each with one idea and one dominant, never a collage of
+   the liked parts of earlier ones.
 5. **Compose in order:** verb and dominant → route → grouping by space → type levels →
    colour budget → states → copy → motion. Cheapest move first.
 6. **Pre-flight self-check** (the lens 01 pre-tests, every `blocking` constraint, the state
    matrix, the stress set) and the **build note** (`templates/build-note.md`): rules applied,
    conflicts resolved, deviations with reasons, open decisions, what needs review,
-   rule-candidates. Then hand over to a separate review.
+   rule-candidates. Then hand over to a separate review. A correction the owner makes twice
+   is a rule that failed: restate it and check the whole artifact, not the spot.
 
 Full procedure, per-medium notes (design file, code, written spec), iteration on feedback:
 `method/build-method.md`.
@@ -258,6 +263,9 @@ Build:
   the build note says what still needs a review.
 - No library and no log: neutral, platform-default values, and every project-specific choice
   listed as a rule-candidate.
+- Nothing is hand-built where the library or a neighbouring screen has it, and a change to a
+  repeated element goes to every copy. A source that cannot be read is reported, never
+  filled in from memory.
 
 Spec and test:
 
@@ -297,6 +305,7 @@ method/review-method.md                 review mode: the reproducible procedure
 method/build-method.md                  build mode: brief, constraints, composition, pre-flight
 method/spec-method.md                   spec mode: scenarios, acceptance criteria, release gates (PM)
 method/test-method.md                   test mode: cases, execution, bug reports (QA)
+method/research-method.md               before a page for a new audience: sources, competitors, checklists, personas
 method/product-method.md                connecting a product: inputs, pack scaffold, learn mode, hand-over
 method/language.md                      output language rule: what is translated, what stays English
 foundations/perception-and-cognition.md the WHY: mechanisms, evidence levels, myths, glossary

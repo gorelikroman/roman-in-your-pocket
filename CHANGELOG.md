@@ -3,6 +3,49 @@
 Versions follow `.claude-plugin/plugin.json`. Plugin installs stay on a version until it is
 bumped here and in the manifest.
 
+## 2.3.0 — 2026-12-10
+
+What an owner's corrections across five long build sessions (about 290 remarks on three
+products) taught the method. The remarks that came back most often were not about values:
+pages built like copies of each other, screens assembled from parts, a reference followed in
+one detail, a change made in one copy.
+
+- **Build method** (`method/build-method.md`): name the shipped screens that were opened; the
+  owner's last hand edit is the base; a frame the requester points to is a specification and
+  is reproduced whole; prior art before a new kind of screen; "this" without a pointer is asked
+  about; work in the medium the requester named. A new part, **Porting from another surface**:
+  capture the real source completely, diff against the ticket before drawing, port everything
+  and cut on purpose. Directions: one idea and one dominant each, never a collage of liked
+  parts; a dislike without a reason gets options. A family of pages shares mechanics, not
+  content. Design file: text by style, a change goes to every copy, real images, the language
+  of the active mode, unique screens before states, a readable board. A prototype for showing
+  is real layout in one self-contained file. Pre-flight: the reference, the copies, reuse, jobs
+  and destinations. A remark made twice is a rule that failed.
+- **Research method** (`method/research-method.md`, new): the pre-step for a page whose
+  audience nobody has studied. Research → checklists → personas → concept, one topic at a
+  time; a closed source is opened, not skipped; competitors are the market's leaders checked
+  by traffic, ordered by strength, captured at the width being designed; three checklists
+  (problems, expectations, fears and doubts) kept next to the mockup and marked covered or
+  not; persona boards of eleven frames with each persona's share and an age table; a study's
+  sample is read before its conclusion.
+- **New lens entries.** Lens 04: A page family shares mechanics, not content. Lens 05:
+  Consecutive steps look different. Lens 06, a new part *Pages that sell*: The first screen
+  carries the offer · Lead with what the visitor wants; hurdles are stated, not headlined · One
+  FAQ, ordered by the page's decision · People and proof look real. Lens 07: One thought, one
+  place. Lens 09: A change of speed has no step · Nothing of an element shows before it
+  arrives · A stacked section is covered only after it has been shown. Lens 11: A tappable row
+  has a destination · A carousel only when the set cannot be shown · Equal heights come from
+  content, not from stretching · A picture in a tile keeps a margin. Lens 12: The desktop twin
+  is rebuilt at desktop scale.
+- **Sharpened entries.** Lens 01 · No blinding monotony now covers a detail screen built as a
+  column of equal cards (the island). Lens 12 · Longread dramaturgy: a signature device marks
+  two or three turns, never every floor; neighbouring floors never share a fill. Lens 13 ·
+  Cleanup pass: a sixth squint item, "assembled from parts", with its marks.
+- **Test method**: walk the flow to its end on a test build; a conformance run against the
+  design is a table per screen with a picture for every finding and a comment column.
+- `templates/build-note.md`: what was opened before building; the reference, the copies and
+  reuse in the pre-flight.
+
 ## 2.2.0 — 2026-12-08
 
 One order for every product pack:

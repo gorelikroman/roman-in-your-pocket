@@ -89,6 +89,9 @@ not write the same check twice under two rules.
   accessibility-tree excerpt, the network log.
 - A visible element is not proof of behaviour: the focus ring must be seen moving, the
   announcement must be heard, the retry must be observed working.
+- Walk the flow to its end. On a test build, with test data, accept the consents, skip what
+  can be skipped and reach the final screen; a run that stops at the first gate has tested
+  nothing behind it. On a live product, ask before accepting or submitting anything.
 - Measurable cases can run unattended. `scripts/live-checks.js` measures a rendered page
   (overlapping targets, target sizes, clipped and spilling text, sideways scroll) and maps
   axe-core results (contrast, names, labels, alt, the 24 px floor) to catalog IDs; each finding
@@ -118,6 +121,13 @@ the cases. Every defect has:
 A problem that is a design decision rather than an implementation defect (the build matches
 the design, and the design breaks a rule) is filed against design and flagged for a review,
 not closed as "works as designed".
+
+**A conformance run against the design** (does the build match the mockup) is delivered as a
+table per screen in the ticket, one row per finding: what differs · phone width · desktop
+width · the link to the design frame · the picture · an empty comment column the designer or
+the PM answers in. Every finding has a side-by-side picture — the design, the build at each
+width tested. A finding with no picture is not filed: numbers alone cannot be checked by the
+person who has to decide.
 
 ---
 

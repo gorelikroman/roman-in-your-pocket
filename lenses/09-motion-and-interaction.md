@@ -181,6 +181,13 @@ Ranges; pick per product and record the choice in the project's log.
 - **Severity:** note
 - **Tells:** skeleton shimmer with ease-in-out; a CTA pulse at ±8 %.
 
+### A change of speed has no step
+- **Rule:** When motion slows toward rest or passes between two speeds (a wheel settling, a carousel braking, an item easing into its slot), the deceleration is continuous and spread over enough distance that no frame reads as a stop. A fast opening phase is short and hands over to the slow one through a long ease, never a switch.
+- **Why:** A sudden drop in velocity is read as an event, a stop or a stutter, even when the object keeps moving [motion perception].
+- **Check:** Step through the frames around the slow-down and compare the distance travelled per frame: is there a cliff? Watch the element that is about to reach its place: does it seem to pause first?
+- **Severity:** note
+- **Tells:** an item that hesitates just before it arrives; two seconds at full speed, then an instant drop to idle; frame steps of 10°, 8.5°, 6.4° read as a brake.
+
 ## Choreography
 
 ### Stage one hero per beat
@@ -234,6 +241,20 @@ Overlap between consecutive items: 0 % methodical, 25 % brisk (default), 50 % fl
 - **Severity:** warning
 - **Tells:** in from the right, out through the bottom; a toast that fades in place after sliding in; a swipe that releases into a fade; a modal that appears from a direction it cannot be dismissed toward; a bouncing hero illustration on a form.
 - **Catalog:** H-06
+
+### Nothing of an element shows before it arrives
+- **Rule:** Until an element enters, its place shows what lies behind it: no placeholder block, no cut-out, no empty frame. Text that the entering image accompanies stays readable through the entrance, recoloured over the image if it must be, and does not fade out to make room. An image that is partly revealed has no hard edge.
+- **Why:** A reserved hole is a second, unexplained object, and text that vanishes mid-read breaks the reading [figure–ground] [object constancy].
+- **Check:** Freeze the sequence a moment before each entrance: what is in the element's place? Freeze it halfway: can the heading still be read, and where is the image's edge?
+- **Severity:** warning
+- **Tells:** rectangles of page colour cut out of a video where tiles will appear; a headline that dissolves as the photograph comes in; a photograph whose top edge is a razor line in the middle of its fade.
+
+### A stacked section is covered only after it has been shown
+- **Rule:** Where sections pin and the next one slides over, the covering starts after the pinned section has scrolled fully into view, its last block included; an interactive block gets room below it and a short hold before anything covers it. Stacking is a device for a few joints of a page, not a duty of every pair of sections, and a section that recedes shows no band of page background around it.
+- **Why:** Content covered before it was seen is content removed; a control at the very edge of a moving seam cannot be aimed at [change blindness] [affordance and signifier].
+- **Check:** Scroll slowly through each seam: is the last block of the lower section fully visible, and usable, before the upper one reaches it? Look at the edges of a receding section.
+- **Severity:** warning
+- **Tells:** a section covered while its last card is still below the fold; a tappable block that sits at the screen's bottom edge and is covered within a few pixels of scroll; white strips beside a section that scales down.
 
 ## Physicality, origin and overlay motion
 

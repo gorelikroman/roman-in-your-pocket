@@ -147,6 +147,36 @@ content), grayscale without hover (signifiers).
 - **Severity:** warning
 - **Tells:** long forms where most fields are "optional"; a preferences page as the onboarding step.
 
+## Pages that sell
+
+### The first screen carries the offer
+- **Rule:** On a page that sells, the first screen shows the headline, the two or three points that make the case, and the action — together, without scrolling, at the smallest supported height. The hero image gives up height to them; categories or products that the visitor is choosing between outrank the size of a hero video.
+- **Why:** The first screen is where the visitor decides whether the page is about them, and what opens the page frames everything after it [gist first] [serial position].
+- **Check:** At the phone viewport, without scrolling: are the headline, the points and the action all visible? Measure how much of the first screen the image takes.
+- **Severity:** warning
+- **Tells:** a hero photograph filling the screen with the points one scroll below; the action first appearing on the second screen; a video so tall that the choices under it are cut off.
+
+### Lead with what the visitor wants; hurdles are stated, not headlined
+- **Rule:** The opening of a selling page speaks to what the visitor wants back, in their own words. The steps that cost them effort (a test, a call, a form, a wait) are stated plainly before commitment, where the process is explained and in the FAQ; they are not the headline, the first points or the button label. This never hides a cost: price, recurrence and conditions follow Money is explicit.
+- **Why:** The first items frame what follows, and an obstacle named first is weighed before any reason to cross it [framing] [loss aversion].
+- **Check:** Read the first screen and list every item that is an effort for the visitor; then find where each effort is disclosed before the commit.
+- **Severity:** note; blocking when an effort or a cost is not disclosed before commitment
+- **Tells:** "a test and a video call" as the first two points; the process steps above the reasons; a heading that describes the audience from outside ("two reasons people come here") where it could address the wish ("what do you want back?").
+
+### One FAQ, ordered by the page's decision
+- **Rule:** Questions and answers live in one FAQ per page, not in a second "straight answers" block. Its first questions are the ones behind the decision this page asks for (is this for me, what does it cost in full, can I stop); reference questions follow, or move to the page they belong to. It is short: the questions visitors actually raised, not every one that could be written.
+- **Why:** Two answer blocks split the search, and a long list buries the three questions that decide [serial position] [cognitive load].
+- **Check:** Count the answer blocks on the page. Read the first three questions against the page's decision. Count the questions and ask which came from real visitors (support, reviews, research).
+- **Severity:** note
+- **Tells:** a "straight answers" card and an FAQ on one page; eighteen questions; the first question about how to use the product on a page where the visitor is still deciding whether the service suits them.
+
+### People and proof look real
+- **Rule:** A selling page shows people as well as interface: a person in frame every few sections, large, and early. Proof is specific and unpolished: a review names what the person used, a before-and-after pair is two separate frames that look taken by the person, with the angle slightly different between them. Photographs that read as stock, and proof that looks produced, are replaced.
+- **Why:** Faces are looked at first and a page of cards with no person reads as a tool, not an offer; polish is the visible mark of advertising, and advertising-shaped content is discounted [faces win] [processing fluency].
+- **Check:** Scroll the page and mark each section with a person in it; look for the first one. For each review: is the product named, is the photograph plausibly the reviewer's own?
+- **Severity:** note
+- **Tells:** a page of gauges, tabs and receipts with no face; catalogue-perfect portraits; a before-and-after glued into one image with identical framing; a review with no product.
+
 ## Trust and ethics
 
 ### Money is explicit
