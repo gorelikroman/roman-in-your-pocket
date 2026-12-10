@@ -165,9 +165,16 @@ Screen states on a phone (all four mandatory) are in lens 05 · Required states 
 - **Severity:** note
 - **Tells:** a three-column desktop form whose mobile twin is a single stack in a different order.
 
+### The desktop twin is rebuilt at desktop scale
+- **Rule:** The desktop twin is built from the current mobile screen, section by section, and re-cut for the wide canvas: the hero and the section headers get their own height and crop, images are chosen again for the wide frame, and the type steps up — labels, captions and legal text that were 10–12 on the phone are 13–14 or more, leads and titles step up with them. An older desktop file is never the base once the mobile has moved on.
+- **Why:** Phone sizes on a desktop canvas are fine print at desktop viewing distance, and a twin patched from a stale desktop silently loses what the mobile gained [critical print size] [crowding].
+- **Check:** Diff the section list against the current mobile. Find the smallest text on the desktop frame. Compare the hero and header heights and crops with the phone's.
+- **Severity:** warning
+- **Tells:** 12 px captions across a 1440 frame; a phone hero stretched to full width; the buttons updated and the headers, images and type left from the old desktop.
+
 ### Longread dramaturgy
-- **Rule:** A long page is a story on the scroll timeline: floors are events (setup → development → climax → resolution); each block is born from the previous, rhymes with it and adds something new. The vertical is the constant, the horizontal the variable that sets tempo. After a dense text block insert a rest (an image, air). State the motif on the first screen and develop it; end with a footer carrying the canonical closing set (name, copyright, subscribe, social, back to top).
+- **Rule:** A long page is a story on the scroll timeline: floors are events (setup → development → climax → resolution); each block is born from the previous, rhymes with it and adds something new. The vertical is the constant, the horizontal the variable that sets tempo. After a dense text block insert a rest (an image, air). Rests come as a photograph behind a floor or a change of surface, gently: a signature device (a sheet rising over a photograph, a full-bleed colour) marks two or three turns of the story, never every floor, and two neighbouring floors never share the same fill or gradient. State the motif on the first screen and develop it; end with a footer carrying the canonical closing set (name, copyright, subscribe, social, back to top).
 - **Why:** [serial position] — the first and last floors are remembered best, and [vigilance] — a high perception tempo cannot be held long, so rests and a real closing are structural, not decorative.
 - **Check:** Walk the page floor by floor: where are the rests? Does each floor pick up the previous axis (see lens 01 · Force-line continuity across scroll)? Is the last floor a real closing, not an afterthought?
 - **Severity:** note
-- **Tells:** six text floors with no pause; a page that ends mid-thought; a footer that is one grey line.
+- **Tells:** six text floors with no pause; a page that ends mid-thought; a footer that is one grey line; every section a sheet sliding over the last, so the page flickers; a green floor running into a green gradient with no seam.

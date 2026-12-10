@@ -171,6 +171,7 @@ rules only".
 |---|---|
 | `SKILL.md` | Entry point: modes, roles, language, product layers, routing, severity, precedence |
 | `method/review-method.md` · `build-method.md` · `spec-method.md` · `test-method.md` | The four procedures |
+| `method/research-method.md` | Research before a page for a new audience: sources, competitors, the three checklists, personas |
 | `method/language.md` | Output language rule: what is translated, what stays English |
 | `method/product-method.md` · `commands/new-product.md` | Connecting a product: inputs, pack scaffold, learn mode, hand-over |
 | `foundations/perception-and-cognition.md` | The WHY: 72+ mechanisms with evidence levels, myths, glossary |

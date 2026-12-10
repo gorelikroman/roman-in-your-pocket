@@ -133,6 +133,7 @@ Surgical, diff-scoped, behaviour-preserving. Run it on generated or hastily buil
 3. Monotone layout → vary density by zone, group by proximity, differentiate cards by role (lens 01).
 4. Timid colour (five low-commitment tints, or one accent smeared everywhere) → one accent at about 10 %, structural neutrals elsewhere (lens 03).
 5. Borders doing the work of space → spacing and surface steps; keep lines only where separation needs one (lens 01).
+6. Assembled from parts → one idea and one dominant element per screen. The marks of assembly: grey tiles inside a white card, a badge on everything, capital micro-labels with nothing to label, a small chart or a decorative gauge that carries no reading, three steps drawn with one icon, a card inside a card inside a card, a variant built by combining the liked pieces of the rejected ones (lens 01 · No blinding monotony, and the inverted dominant).
 
 **Pass 2 — scan the diff** for line-level tells:
 - Colour names: generic names (a numbered grey, a numbered surface, an inline hex) → semantic names; competing accents → one; decorative gradients or tints → remove, or make them mean status or action; a different hue per surface → one hue, lightness shifts.

@@ -123,6 +123,13 @@ Reading modes and rhyme are checked in lens 01 (Choose the reading mode first; R
 - **Severity:** warning
 - **Tells:** A six-plan comparison table; a carousel of comparable cards with no way to fix two of them.
 
+### A page family shares mechanics, not content
+- **Rule:** Pages of one family (categories, product lines, audiences) share the mechanics — the header, the opening, the product card, the FAQ component, the footer — and nothing else by default. The sections that argue are composed per page from what that page's visitor came with: the problem in their words, what they expect, what they fear. A section moves to another page only when that audience has the same reason for it, and its form is chosen again for that audience's state: a blunt two-portrait block for one audience is a quiet "imagine not thinking about it" for another.
+- **Why:** A template answers "what do our pages contain"; the visitor asks "is this about me". Sections that recur unchanged are read as boilerplate and skipped, and a tone tuned for one audience misfires on the next [schemas and scripts] [habituation].
+- **Check:** Lay the family side by side and mark every section whose form is identical across pages: is each one mechanics, or an argument that was copied? For each page, name the visitor's state and point to the section that answers it. Compare the count of images and of unique sections with the family's hand-made pages.
+- **Severity:** warning
+- **Tells:** the same tail of sections on six pages; the same step photographs on every page; a section pasted in the form it had on the page it came from; a batch script that wrote the emotional sections as well as the header.
+
 ## Reference tables
 
 ### Task profiles at a glance

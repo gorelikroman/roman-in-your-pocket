@@ -1,6 +1,6 @@
 {
   "name": "roman-in-your-pocket",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "description": "Roman in your Pocket — a design critic for Claude Code: UX/UI rules for designers, PMs, QA and developers in review, build, spec and test modes, over perception science, interaction rules and product gates. Product-neutral; product layers install as separate packs.",
   "author": {
     "name": "gorelikroman"

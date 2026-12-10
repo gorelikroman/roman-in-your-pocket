@@ -541,6 +541,19 @@ Determinate progress only when a truthful percentage exists; otherwise indetermi
 - **Tells:** a 4-step indicator over a 9-screen flow; "Step 2 of 3" followed by "Step 2 of 5".
 - **Catalog:** D-30
 
+### Consecutive steps look different
+- **Rule:** Two consecutive steps of a flow can be told apart at a glance: the heading changes
+  and the dominant changes. An object carried over from the previous step (the chosen product,
+  the plan) shrinks to one quiet summary line with a way to change it, and nothing is shown
+  twice on one step.
+- **Why:** A step that looks like the one before reads as "nothing happened": the user taps
+  again or doubts the tap [change blindness].
+- **Check:** Put the two frames side by side at thumbnail size: can they be told apart? Count
+  how many times the carried object appears on the second step.
+- **Severity:** warning
+- **Tells:** the same large product photo heading two steps in a row; the product named in the
+  header and again in a card below; a step whose only change is below the fold.
+
 ## 6. Status and feedback
 
 ### Status escalates
